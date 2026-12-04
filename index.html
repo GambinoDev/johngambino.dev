@@ -160,6 +160,9 @@ p { margin: 0; }
 .slides img:nth-child(2) { animation-delay: 5s; }
 .slides img:nth-child(3) { animation-delay: 10s; }
 @keyframes slide { 0% { opacity: 0; } 4%, 30% { opacity: 1; } 36%, 100% { opacity: 0; } }
+.vw { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); }
+.slides.two img { animation-name: rq2; animation-duration: 10s; }
+.slides.two img:nth-child(2) { animation-delay: 5s; }
 .capy-info { padding: 12px 18px 14px; display: flex; flex-direction: column; gap: 22px; }
 .capy-info h3 { font-size: clamp(30px, 3vw, 40px); }
 .capy-info p { font-size: 16px; line-height: 1.6; color: var(--cardbody); }
@@ -340,7 +343,7 @@ p { margin: 0; }
 
   <div id="work" class="section-head c4">
     <h2>Things I've built</h2>
-    <span>4 projects</span>
+    <span>5 projects</span>
   </div>
 
   <article class="tile card capy c4">
@@ -371,7 +374,33 @@ p { margin: 0; }
     </div>
   </article>
 
-
+  <article class="tile card capy vw c4">
+    <div class="capy-info">
+      <div style="display:flex;flex-direction:column;gap:14px">
+        <span class="tag tag-live">Live</span>
+        <h3>Vodworthy</h3>
+        <p>Spoiler-free hype scores for pro League of Legends, Valorant, CS2 and Dota 2. It scores how close and chaotic each game was without telling you who won, so you know whether the VOD is worth watching. Fans can sign in and add their own rating.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:6px"><a class="btn btn-solid" href="https://vodworthy.com">Open the site</a></div>
+      </div>
+      <dl class="facts">
+        <dt>Stack</dt><dd>C#, ASP.NET Core</dd>
+        <dt>Data</dt><dd>GRID Open Access APIs</dd>
+        <dt>Hosting</dt><dd>Azure, Cloudflare</dd>
+        <dt>Sign-in</dt><dd>Discord, Google</dd>
+        <dt>Role</dt><dd>Everything</dd>
+      </dl>
+    </div>
+    <div class="shot">
+      <div class="shot-bar">
+        <div class="lights" aria-hidden="true"><span></span><span></span><span></span></div>
+        <span class="url">vodworthy.com</span>
+      </div>
+      <div class="slides two">
+        <img src="/assets/vodworthy-hype.webp" alt="Vodworthy showing a CS2 map between Vitality and Astralis with a hype score of 8.7, a tension bar and a score breakdown, with the result hidden" width="1600" height="768" loading="lazy">
+        <img src="/assets/vodworthy-draft.webp" alt="Vodworthy's League of Legends view of the Worlds 2026 final, with spoiler-safe game buttons and the champion draft" width="1600" height="768" loading="lazy">
+      </div>
+    </div>
+  </article>
 
   <article class="tile toolkit c4">
     <div class="toolkit-text">
