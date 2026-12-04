@@ -84,6 +84,12 @@
 html { scroll-behavior: smooth; }
 body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--fb); font-size: 16px; line-height: 1.5; -webkit-font-smoothing: antialiased; }
 html, body { overflow-x: clip; }
+/* scrollbar: slim lilac thumb on the page colour */
+::-webkit-scrollbar { width: 12px; height: 12px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 999px; border: 3px solid var(--bg); }
+::-webkit-scrollbar-thumb:hover { background: var(--accenttext); }
+@supports not selector(::-webkit-scrollbar) { html { scrollbar-color: var(--accent) var(--bg); scrollbar-width: thin; } }
 a { color: inherit; }
 img { display: block; max-width: 100%; }
 h1, h2, h3 { font-family: var(--fd); font-weight: 700; letter-spacing: -0.025em; line-height: 1.02; margin: 0; text-wrap: balance; }
